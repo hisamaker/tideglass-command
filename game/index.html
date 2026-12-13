@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tideglass Command - Turn-Based Tactics</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #071c2c; }
+  #wrap { height: 100%; display: flex; align-items: center; justify-content: center; }
+  #game {
+    width: min(100vw, calc(100vh * 1.6));
+    height: min(100vh, calc(100vw / 1.6));
+    display: block; touch-action: none; cursor: pointer;
+  }
+  #status {
+    position: absolute; width: 1px; height: 1px; overflow: hidden;
+    clip-path: inset(50%); white-space: nowrap;
+  }
+</style>
+</head>
+<body>
+<div id="wrap">
+<canvas id="game" width="1280" height="800"
+  aria-label="Tideglass Command: turn-based tactics on a 12 by 9 grid. Click a keeper, move on blue tiles, attack foes in red range, then end the turn."></canvas>
+</div>
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
