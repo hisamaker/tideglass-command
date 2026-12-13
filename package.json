@@ -1,0 +1,1 @@
+{"description":"Tideglass Command: turn-based tactics on a 12x9 grid, five lantern keepers against the fog beasts.","engines":{"node":">=22.18"},"name":"tideglass-command","private":true,"scripts":{"dossier":"node main.ts","start":"node serve.ts","test":"node --test tests/"},"type":"module","version":"1.0.0"}
